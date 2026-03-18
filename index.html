@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeHost | Conciergerie Airbnb de Luxe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Tailwind via CDN (pour que les classes Tailwind fonctionnent sans build) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/custom.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body class="bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 font-['Inter'] text-slate-900 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-gradient-to-r from-indigo-600/90 via-purple-600/80 to-pink-600/70 backdrop-blur-xl border-b border-white/15 shadow-sm px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-gradient-to-br from-indigo-400 to-pink-500 rounded-2xl flex items-center justify-center shadow-lg shadow-indigo-500/25">
+                    <i data-lucide="key" class="w-6 h-6 text-white"></i>
+                </div>
+                <span class="text-2xl font-bold bg-gradient-to-r from-indigo-200 via-purple-200 to-pink-200 bg-clip-text text-transparent">LuxeHost</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-white/90">
+                <a href="index.html" class="hover:text-white transition-all duration-300 hover:scale-105">Accueil</a>
+                <a href="tarif.html" class="hover:text-white transition-all duration-300 hover:scale-105">Tarifs</a>
+                <a href="contact.html" class="hover:text-white transition-all duration-300 hover:scale-105">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button data-mobile-menu-button class="text-white/90 hover:text-white transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="md:hidden hidden mt-4">
+            <div class="flex flex-col gap-2 bg-white/90 backdrop-blur-xl rounded-2xl p-4 shadow-lg">
+                <a href="index.html" class="text-slate-700 font-semibold px-4 py-2 rounded-lg hover:bg-indigo-50 transition">Accueil</a>
+                <a href="tarif.html" class="text-slate-700 font-semibold px-4 py-2 rounded-lg hover:bg-indigo-50 transition">Tarifs</a>
+                <a href="contact.html" class="text-slate-700 font-semibold px-4 py-2 rounded-lg hover:bg-indigo-50 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1920&q=80" alt="Villa de luxe" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-br from-black/80 via-black/60 to-slate-900/90"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-indigo-900/20 to-transparent"></div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 w-20 h-20 bg-white/10 rounded-full blur-xl animate-pulse"></div>
+        <div class="absolute bottom-32 right-16 w-32 h-32 bg-indigo-500/20 rounded-full blur-2xl animate-pulse delay-1000"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-6 py-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-white text-sm font-semibold mb-8">
+                <i data-lucide="gem" class="w-4 h-4"></i>
+                Conciergerie Haut de Gamme • Maroc
+            </div>
+
+            <h1 class="text-5xl md:text-8xl font-black mb-8 tracking-tight leading-tight text-white">
+                Maximisez vos revenus
+                <span class="block bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">sans lever le petit doigt</span>
+            </h1>
+
+            <p class="text-xl md:text-2xl text-slate-200 mb-12 max-w-4xl mx-auto leading-relaxed font-light">
+                Gestion locative <span class="font-semibold text-white border-b-2 border-indigo-400">100% automatisée</span> pour vos villas et appartements de prestige à Fès.
+            </p>
+
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center mb-8">
+                <a href="tarif.html" class="group relative bg-white text-slate-900 px-8 py-4 rounded-2xl font-bold shadow-2xl hover:shadow-white/25 transition-all duration-300 transform hover:scale-105 hover:-translate-y-1">
+                    <span class="relative z-10 flex items-center gap-2">
+                        <i data-lucide="trending-up" class="w-5 h-5"></i>
+                        Voir nos offres
+                    </span>
+                    <div class="absolute inset-0 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </a>
+                <a href="https://wa.me/212777079210" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-2xl font-bold shadow-2xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 flex items-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    WhatsApp Direct
+                </a>
+            </div>
+
+            <div class="flex items-center justify-center gap-8 text-indigo-200 text-sm font-medium">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="clock" class="w-4 h-4"></i>
+                    Réponse en 30 min
+                </div>
+                <div class="flex items-center gap-2">
+                    <i data-lucide="shield" class="w-4 h-4"></i>
+                    Garantie satisfaction
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-indigo-600 to-purple-600 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="group">
+                    <div class="text-4xl font-black mb-2 group-hover:scale-110 transition-transform">500+</div>
+                    <div class="text-indigo-200 font-medium">Propriétés gérées</div>
+                </div>
+                <div class="group">
+                    <div class="text-4xl font-black mb-2 group-hover:scale-110 transition-transform">98%</div>
+                    <div class="text-indigo-200 font-medium">Taux d'occupation</div>
+                </div>
+                <div class="group">
+                    <div class="text-4xl font-black mb-2 group-hover:scale-110 transition-transform">24/7</div>
+                    <div class="text-indigo-200 font-medium">Support disponible</div>
+                </div>
+                <div class="group">
+                    <div class="text-4xl font-black mb-2 group-hover:scale-110 transition-transform">4.9/5</div>
+                    <div class="text-indigo-200 font-medium">Note clients</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-32 bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 tracking-tight">Nos Services</h2>
+                <p class="text-xl text-indigo-700 max-w-3xl mx-auto">Une gestion complète et professionnelle pour maximiser vos revenus locatifs</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group text-center p-8 rounded-3xl bg-white/70 backdrop-blur-md border border-white/40 shadow-sm hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="camera" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Shooting Professionnel</h3>
+                    <p class="text-slate-600">Photos d'exception réalisées par nos photographes spécialisés dans l'immobilier de luxe</p>
+                </div>
+
+                <div class="group text-center p-8 rounded-3xl bg-white/70 backdrop-blur-md border border-white/40 shadow-sm hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="sparkles" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Ménage & Entretien</h3>
+                    <p class="text-slate-600">Nettoyage professionnel entre chaque séjour pour un accueil impeccable</p>
+                </div>
+
+                <div class="group text-center p-8 rounded-3xl bg-white/70 backdrop-blur-md border border-white/40 shadow-sm hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="users" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Accueil VIP</h3>
+                    <p class="text-slate-600">Remise des clés et assistance personnalisée pour vos voyageurs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs Section -->
+    <section id="tarifs" class="py-32 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 tracking-tight">Nos Tarifs</h2>
+                <p class="text-indigo-400 font-semibold text-lg">Simple • Transparent • Rentable</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group p-8 rounded-3xl bg-slate-800 border border-slate-700 hover:border-indigo-500 transition-all duration-300 hover:-translate-y-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-indigo-600 rounded-xl flex items-center justify-center">
+                            <i data-lucide="zap" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold">Essentiel</h3>
+                    </div>
+                    <div class="text-5xl font-black mb-6 text-indigo-400">15%</div>
+                    <ul class="space-y-3 text-slate-300 mb-8">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-400"></i> Gestion des annonces</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-400"></i> Support voyageurs</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-400"></i> Optimisation prix</li>
+                    </ul>
+                </div>
+
+                <div class="group p-8 rounded-3xl bg-gradient-to-br from-indigo-600 to-purple-600 shadow-2xl scale-105 relative hover:scale-110 transition-all duration-300">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-white text-indigo-600 text-xs font-bold px-4 py-2 rounded-full shadow-lg">RECOMMANDÉ</div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
+                            <i data-lucide="crown" class="w-6 h-6 text-indigo-600"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">Premium</h3>
+                    </div>
+                    <div class="text-5xl font-black mb-6 text-white">20%</div>
+                    <ul class="space-y-3 text-indigo-100 mb-8">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-white"></i> Inclus Essentiel</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-white"></i> Ménage & Linge</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-white"></i> Accueil physique</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-white"></i> Maintenance 24/7</li>
+                    </ul>
+                    <a href="https://wa.me/212777079210" class="block text-center bg-white text-indigo-600 py-3 rounded-xl font-bold hover:bg-slate-100 transition-colors">Commencer</a>
+                </div>
+
+                <div class="group p-8 rounded-3xl bg-slate-800 border border-slate-700 hover:border-indigo-500 transition-all duration-300 hover:-translate-y-2">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-slate-600 rounded-xl flex items-center justify-center">
+                            <i data-lucide="building" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold">Prestige</h3>
+                    </div>
+                    <div class="text-3xl font-black mb-6 text-slate-400">Sur devis</div>
+                    <ul class="space-y-3 text-slate-300 mb-8">
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-400"></i> Multi-propriétés</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-400"></i> Shooting photo pro</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-green-400"></i> Déco & Ameublement</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-32 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-6xl font-black mb-6 tracking-tight">Témoignages Clients</h2>
+                <p class="text-xl text-slate-600">Ce que disent nos propriétaires partenaires</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">S</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Sarah M.</div>
+                            <div class="text-slate-500 text-sm">Propriétaire Riad Fès</div>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 mb-4">
+                        ★★★★★
+                    </div>
+                    <p class="text-slate-600 italic">"LuxeHost a transformé ma gestion locative. Mes revenus ont augmenté de 40% et je n'ai plus à m'inquiéter de quoi que ce soit."</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-blue-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">M</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Mohamed K.</div>
+                            <div class="text-slate-500 text-sm">Propriétaire Appartement</div>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 mb-4">
+                        ★★★★★
+                    </div>
+                    <p class="text-slate-600 italic">"Service impeccable, communication parfaite. Mes locataires sont ravis et reviennent régulièrement."</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-white font-bold">L</span>
+                        </div>
+                        <div>
+                            <div class="font-bold">Leila B.</div>
+                            <div class="text-slate-500 text-sm">Propriétaire Villa</div>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 mb-4">
+                        ★★★★★
+                    </div>
+                    <p class="text-slate-600 italic">"L'équipe LuxeHost est professionnelle et réactive. Ils gèrent tout avec une attention remarquable."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-gradient-to-br from-slate-900 to-slate-800 text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-6xl font-black mb-6 tracking-tight">Prêt à commencer ?</h2>
+            <p class="text-xl text-slate-300 mb-12 max-w-2xl mx-auto">Discutons de votre projet et découvrons comment nous pouvons maximiser vos revenus locatifs</p>
+
+            <div class="bg-white/10 backdrop-blur-md p-12 rounded-3xl border border-white/20">
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="phone" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <div class="font-bold mb-2">Appelez-nous</div>
+                        <div class="text-slate-300">+212 777 079 210</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="mail" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <div class="font-bold mb-2">Écrivez-nous</div>
+                        <div class="text-slate-300">lonepsy889@gmail.com</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/212777079210" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-2xl font-bold flex items-center gap-3 justify-center transition-all hover:scale-105">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        WhatsApp Direct
+                    </a>
+                    <a href="contact.html" class="bg-white text-slate-900 px-8 py-4 rounded-2xl font-bold hover:bg-slate-100 transition-all hover:scale-105 flex items-center gap-3 justify-center">
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                        Formulaire de contact
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-indigo-600 to-purple-600 rounded-xl flex items-center justify-center">
+                            <i data-lucide="key" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <span class="text-2xl font-bold">LuxeHost</span>
+                    </div>
+                    <p class="text-slate-400 text-sm">Votre partenaire de confiance pour la gestion locative de luxe au Maroc.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Gestion locative</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Ménage professionnel</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Accueil voyageurs</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Maintenance 24/7</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Navigation</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Accueil</a></li>
+                        <li><a href="tarif.html" class="hover:text-white transition-colors">Tarifs</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                            +212 777 079 210
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                            lonepsy889@gmail.com
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            Fès, Maroc
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400 text-sm">© 2026 LuxeHost. Tous droits réservés.</p>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide icons and mobile menu -->
+    <script>
+        lucide.createIcons();
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const btn = document.querySelector('[data-mobile-menu-button]');
+            const menu = document.getElementById('mobileMenu');
+            btn?.addEventListener('click', function () {
+                menu?.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
